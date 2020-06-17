@@ -5,7 +5,7 @@
 
 <head>
   <meta charset="UTF-8">
-  <title>Final Project</title>
+
 </head>
 
 <body>
